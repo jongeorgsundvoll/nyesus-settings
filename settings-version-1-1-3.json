@@ -1,8 +1,8 @@
 {
   "versionCheckEnabled": false,
-  "latestVersion": "1.1.2",
-  "minSupportedVersion": "1.1.1",
-  "versionMessage": "Ny funksjonalitet:\nNye områder er lagt inn, blant annet heiser, sengeautomater og spiserom for pasienter.",
+  "latestVersion": "1.1.3",
+  "minSupportedVersion": "1.1.2",
+  "versionMessage": "Ny funksjonalitet:\nXXXXX.",
   "loggingEnabled": true,
   "showInfoBox": true,
   "infoBoxText": ""
